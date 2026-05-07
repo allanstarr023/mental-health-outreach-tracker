@@ -1,0 +1,163 @@
+body {
+  background: #f7f8fa;
+  padding-top: 56px;
+}
+
+.bg-teal {
+  background-color: #0b7285;
+}
+
+.btn-primary {
+  background-color: #0b7285;
+  border-color: #0b7285;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #095c6a;
+  border-color: #095c6a;
+}
+
+.sidebar {
+  min-height: calc(100vh - 56px);
+  border-right: 1px solid #e5e7eb;
+}
+
+.sidebar .nav-link {
+  color: #495057;
+  border-radius: 12px;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  background: rgba(11, 114, 133, 0.1);
+  color: #0b7285;
+}
+
+.card-soft {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+
+.badge-status-overdue {
+  background: #e03131;
+}
+
+.badge-status-today {
+  background: #e03131;
+}
+
+.badge-status-tomorrow {
+  background: #f59f00;
+}
+
+.badge-status-upcoming {
+  background: #2f9e44;
+}
+
+.badge-status-completed {
+  background: #2f9e44;
+}
+
+.badge-status-none {
+  background: #e9ecef;
+}
+
+.moht-top-nav .navbar-brand {
+  letter-spacing: 0.2px;
+}
+
+.moht-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  padding: 10px 0;
+  z-index: 1030;
+}
+
+.moht-bottom-link {
+  display: inline-block;
+  width: 100%;
+  padding: 8px 6px;
+  color: #495057;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.moht-bottom-link.active {
+  color: #0b7285;
+}
+
+@media (max-width: 767.98px) {
+  body {
+    padding-bottom: 70px;
+  }
+}
+
+.calendar-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.calendar-dot.overdue,
+.calendar-dot.due_today {
+  background: #e03131;
+}
+
+.calendar-dot.due_tomorrow {
+  background: #f59f00;
+}
+
+.calendar-dot.upcoming {
+  background: #2f9e44;
+}
+
+.moht-week-tabs {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+}
+
+.moht-week-tabs .nav-link {
+  white-space: nowrap;
+}
+
+.moht-timeline {
+  position: relative;
+}
+
+.moht-timeline .list-group-item {
+  position: relative;
+  padding-left: 22px;
+}
+
+.moht-timeline .list-group-item::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 18px;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #0b7285;
+}
+
+.moht-timeline .list-group-item::after {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 30px;
+  bottom: 0;
+  width: 2px;
+  background: #e5e7eb;
+}
+
+.moht-timeline .list-group-item:last-child::after {
+  display: none;
+}

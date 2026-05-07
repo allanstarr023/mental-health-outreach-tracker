@@ -1,0 +1,21 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  RewriteRule ^api/ api/index.php [L]
+
+  RewriteRule ^ index.php [L]
+</IfModule>
+
+<FilesMatch "\.(env|ini|log|sql)$">
+  Require all denied
+</FilesMatch>
+
+<FilesMatch "^(session|database)\.php$">
+  Require all denied
+</FilesMatch>
